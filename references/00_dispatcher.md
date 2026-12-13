@@ -43,3 +43,6 @@ When executing tasks under this skill, **do not guess**. Read the specific modul
 - Module 1 outputs are internal-only unless legal review clears externalization.
 - Never publish contractual figures that are not currently true and certificate-backed (Module 2 misrepresentation rule).
 - Verify all context saturation matrix specifications and policy links against ground-truth contracts before deployment (Module 7).
+
+## Canonical Knowledge Base (`agent-kb`)
+Pull compact Dec 2026 entity vetting, trust fan-out, and propagation benchmarks via `kb_get("seo.core_updates.dec2026_entity_and_topical_map")`, `kb_get("seo.ai_search.multiformat_geo")`, and `kb_get("seo.ai_search.qfo_bofu_and_rollback")`.
