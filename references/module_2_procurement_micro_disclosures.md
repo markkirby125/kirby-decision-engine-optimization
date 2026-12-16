@@ -4,6 +4,13 @@
 
 When an LLM compares quotes, generic trust language ("fully insured", "accredited", "quality-assured") is discarded — it cannot be compared. **Exact, checkable figures are what the model can weigh.**
 
+## 2.0 AI Liability Aversion Hypothesis & High-Liability Procurement Forensics
+
+*Ground truth: `kb_get("seo.ai_search.offpage_topical_map")` (Kasra Dash Dec 2026; directional, single-source practitioner observation).*
+
+* **AI Liability Aversion (Practitioner Working Hypothesis):** Traditional search returns 10 blue links, leaving vendor evaluation to the searcher. Conversational LLMs typically synthesize **one recommendation** or a narrow shortlist; practitioners hypothesize this single-recommendation format makes models weight verifiable compliance, insurance, and bounded execution proof heavily in high-stakes B2B and public-sector prompts rather than relying on popularity or review count alone.
+* **UK School-Extension Single-Prompt Observation (Dec 2026, unverified):** In one observed UK school-extension procurement prompt, a 15-year-old firm with **400 five-star GBP reviews** was passed over in favor of (a) a **council-selected tender bidder** (1 of 5 shortlisted) and (b) a **2-year-old firm** publishing **CHAS accreditation + insurance coverage + a concrete case study stating exact project value, completion date, and delivery within the 6-week summer holiday window**. **Takeaway:** Verifiable compliance credentials paired with bounded execution case studies (exact value, date, delivery constraint) **may outweigh** raw GBP review count in high-liability B2B/public-sector prompts — test per prompt category via Module 1 reverse-audits.
+
 ## 2.1 The Disclosure Standard
 
 Every contractual trust factor is disclosed at its **exact value with its certificate name** (figures below are illustrative examples — real values must be certificate-backed per §2.3):
